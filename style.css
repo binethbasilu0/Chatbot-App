@@ -37,3 +37,10 @@ header{
     text-align: center;
     text-shadow: 0 0 5px rgba(0,0,0,0.5);
 }
+
+.chat-box{
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+    background: transparent;
+}
