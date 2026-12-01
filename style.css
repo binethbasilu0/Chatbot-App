@@ -60,3 +60,9 @@ header{
     align-self: flex-end;
     margin-left: auto;
 }
+
+.bot-message{
+    background: rgba(255,255,255,0.9);
+    color:black;
+    align-self: flex-start;
+}
